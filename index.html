@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Order Management System</h1>
+
+    <!-- Create Order -->
+    <div class="card">
+        <h2>Create Order</h2>
+
+        <input type="text" id="customerName" placeholder="Customer Name">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <button onclick="createOrder()">Create Order</button>
+    </div>
+
+    <!-- Get Order -->
+    <div class="card">
+        <h2>Get Order By ID</h2>
+
+        <input type="text" id="searchOrderId" placeholder="Order ID">
+
+        <button onclick="getOrder()">Get Order</button>
+
+        <div id="singleOrder"></div>
+    </div>
+
+    <!-- Update Status -->
+    <div class="card">
+        <h2>Update Order Status</h2>
+
+        <input type="text" id="updateOrderId" placeholder="Order ID">
+
+        <button onclick="updateStatus()">Update Status</button>
+    </div>
+
+    <!-- All Orders -->
+    <div class="card">
+        <h2>All Orders</h2>
+
+        <button onclick="getAllOrders()">Load Orders</button>
+
+        <div id="ordersContainer"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
