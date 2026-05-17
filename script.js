@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:8080/orders";
+const BASE_URL = "https://springboot-backend-production-829d.up.railway.app/orders";
 
 
 // Create Order
